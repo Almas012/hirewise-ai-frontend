@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  /* Primary */
+  --color-primary-dark: #0B2C4A;
+  --color-primary: #1F6AE1;
+  --color-primary-soft: #EAF3FF;
+
+  /* Backgrounds */
+  --color-bg-main: #F8FAFC;
+  --color-bg-section: #FFF7EC;
+  --color-bg-card: #FFFFFF;
+
+  /* Text */
+  --color-text-heading: #0F172A;
+  --color-text-body: #475569;
+  --color-text-muted: #94A3B8;
+
+  /* Borders */
+  --color-border: #E5E7EB;
+
+  /* Accent */
+  --color-success: #22C55E;
+  --color-icon-bg: #E0ECFF;
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-body);
+}
